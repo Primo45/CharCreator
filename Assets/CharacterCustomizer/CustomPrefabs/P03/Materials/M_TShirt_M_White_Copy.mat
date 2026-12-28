@@ -1,5 +1,18 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-7655514044586700881
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 639247ca83abc874e893eb93af2b5e44, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 0
 --- !u!21 &2100000
 Material:
   serializedVersion: 8
@@ -7,7 +20,7 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: M_Hoodie_01_M_Copy
+  m_Name: M_TShirt_M_White_Copy
   m_Shader: {fileID: -6465566751694194690, guid: ec855ac9dde5dad46bf9fb1af1ae8150,
     type: 3}
   m_Parent: {fileID: 0}
@@ -57,7 +70,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Detail:
-        m_Texture: {fileID: 2800000, guid: 62856fea1fbe5384f889ddc41811250c, type: 3}
+        m_Texture: {fileID: 2800000, guid: 72194bc6badf978468404a92f9ee0479, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _DetailMap:
@@ -73,7 +86,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Detail_Normal:
-        m_Texture: {fileID: 2800000, guid: cecad999130572645ba54d3eab141b87, type: 3}
+        m_Texture: {fileID: 2800000, guid: 2769049ad1a4c3740a9f3355cd39a0d4, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Detail_R:
@@ -105,11 +118,11 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Metallic:
-        m_Texture: {fileID: 2800000, guid: 3b7d818ec6fdecc4cb010554947d9d2e, type: 3}
+        m_Texture: {fileID: 2800000, guid: 057fbac6ad929b143b733e07cc556af1, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Normal:
-        m_Texture: {fileID: 2800000, guid: 3d938ebde3d25de4e94eab4d4451c0b4, type: 3}
+        m_Texture: {fileID: 2800000, guid: 63274245b02222b4c8e4b39158a2c33e, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _NormalMap:
@@ -121,7 +134,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Packed:
-        m_Texture: {fileID: 2800000, guid: 06dc05d325d2e234ea99119b323516a1, type: 3}
+        m_Texture: {fileID: 2800000, guid: b2d60358a92009545ad40139374a1cbe, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Print:
@@ -129,7 +142,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Roughness:
-        m_Texture: {fileID: 2800000, guid: e130358d2f296dd4782ef65bba00d65a, type: 3}
+        m_Texture: {fileID: 2800000, guid: 057fbac6ad929b143b733e07cc556af1, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _SpecularColorMap:
@@ -153,7 +166,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Tint_Mask:
-        m_Texture: {fileID: 2800000, guid: 46149e9ae8948764aa02f32e126ceeae, type: 3}
+        m_Texture: {fileID: 2800000, guid: 43705616f35d62345b81eae873a0387b, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _TransmittanceColorMap:
@@ -194,7 +207,7 @@ Material:
     - _Base_Color_Tiling: 1
     - _BlendMode: 0
     - _Brightness_Adjust: 1
-    - _Cloth_Alpha: 0.8
+    - _Cloth_Alpha: 0
     - _CoatMask: 0
     - _ConservativeDepthOffsetEnable: 0
     - _CullMode: 2
@@ -205,12 +218,12 @@ Material:
     - _DetailNormalScale: 1
     - _DetailSmoothnessScale: 1
     - _Detail_Main_Only: 0
-    - _Detail_Normal_Strength: 0
-    - _Detail_Strength: 0
+    - _Detail_Normal_Strength: 0.3
+    - _Detail_Strength: 0.3
     - _Detail_Strength_B: 0
     - _Detail_Strength_G: 0
     - _Detail_Strength_R: 0
-    - _Detail_Tiling: 1
+    - _Detail_Tiling: 6
     - _Detail_Tiling_B: 1
     - _Detail_Tiling_G: 1
     - _Detail_Tiling_R: 1
@@ -231,7 +244,6 @@ Material:
     - _EnableFogOnTransparent: 1
     - _EnableGeometricSpecularAA: 0
     - _EnergyConservingSpecularColor: 1
-    - _ExcludeFromTUAndAA: 0
     - _HeightAmplitude: 0.02
     - _HeightCenter: 0.5
     - _HeightMapParametrization: 0
@@ -253,7 +265,7 @@ Material:
     - _Metallic_Offset: 0
     - _NormalMapSpace: 0
     - _NormalScale: 1
-    - _Normal_Strength: 1
+    - _Normal_Strength: 0.5
     - _Normal_Tiling: 1
     - _OpaqueCullMode: 2
     - _PPDLodThreshold: 5
@@ -261,10 +273,10 @@ Material:
     - _PPDMinSamples: 5
     - _PPDPrimitiveLength: 1
     - _PPDPrimitiveWidth: 1
-    - _Packed_Color_Influence: 1
+    - _Packed_Color_Influence: 0.8
     - _Packed_Tiling: 1
     - _Print_Main_Only: 0
-    - _Print_Scale: 4
+    - _Print_Scale: 1
     - _QueueControl: 1
     - _QueueOffset: 0
     - _RayTracing: 0
@@ -273,7 +285,7 @@ Material:
     - _RefractionModel: 0
     - _RenderQueueType: 1
     - _RequireSplitLighting: 0
-    - _Roughness_Offset: 0
+    - _Roughness_Offset: 0.8
     - _Smoothness: 0.5
     - _SmoothnessRemapMax: 1
     - _SmoothnessRemapMin: 0
@@ -327,20 +339,20 @@ Material:
     - _EmissiveColorLDR: {r: 0, g: 0, b: 0, a: 1}
     - _InvPrimScale: {r: 1, g: 1, b: 0, a: 0}
     - _IridescenceThicknessRemap: {r: 0, g: 1, b: 0, a: 0}
-    - _Print_Offset: {r: -0.33, g: -0.31, b: 0, a: 0}
+    - _Print_Offset: {r: 0, g: 0, b: 0, a: 0}
     - _Print_Rotation: {r: 0, g: 0, b: 0, a: 0}
     - _SpecularColor: {r: 1, g: 1, b: 1, a: 1}
     - _ThicknessRemap: {r: 0, g: 1, b: 0, a: 0}
-    - _Tint: {r: 0.955174, g: 0.74453783, b: 0.80044615, a: 1}
-    - _Tint_B: {r: 1, g: 1, b: 1, a: 1}
-    - _Tint_G: {r: 0.955174, g: 0.74453783, b: 0.80044615, a: 1}
-    - _Tint_R: {r: 0.95029134, g: 0.95029134, b: 0.95029134, a: 1}
+    - _Tint: {r: 1, g: 0.9853794, b: 0.96622664, a: 1}
+    - _Tint_B: {r: 1, g: 0.9853794, b: 0.96622664, a: 1}
+    - _Tint_G: {r: 1, g: 0.9853794, b: 0.96622664, a: 1}
+    - _Tint_R: {r: 1, g: 0.9853794, b: 0.96622664, a: 1}
     - _TransmittanceColor: {r: 1, g: 1, b: 1, a: 1}
     - _UVDetailsMappingMask: {r: 1, g: 0, b: 0, a: 0}
     - _UVMappingMask: {r: 1, g: 0, b: 0, a: 0}
     - _UVMappingMaskEmissive: {r: 1, g: 0, b: 0, a: 0}
   m_BuildTextureStacks: []
---- !u!114 &7327990077238014725
+--- !u!114 &5640425722252544401
 MonoBehaviour:
   m_ObjectHideFlags: 11
   m_CorrespondingSourceObject: {fileID: 0}
@@ -353,16 +365,3 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   version: 7
---- !u!114 &8380584808772637967
-MonoBehaviour:
-  m_ObjectHideFlags: 11
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 639247ca83abc874e893eb93af2b5e44, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  version: 0
