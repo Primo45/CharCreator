@@ -1,6 +1,19 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!114 &-8658970312494923167
+--- !u!114 &-2702872613421993559
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 639247ca83abc874e893eb93af2b5e44, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 0
+--- !u!114 &-75190924436665359
 MonoBehaviour:
   m_ObjectHideFlags: 11
   m_CorrespondingSourceObject: {fileID: 0}
@@ -87,7 +100,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Eyebrow_Shadow_Map:
-        m_Texture: {fileID: 2800000, guid: 65fb04f35149768439ea70a020737d5a, type: 3}
+        m_Texture: {fileID: 2800000, guid: 51b0e85a8694a0344bcf9e159b7ee2d8, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Eyebrows:
@@ -107,7 +120,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Hair_Shadow_Map:
-        m_Texture: {fileID: 2800000, guid: 3e780002544f03549abc92c2eddc9dcc, type: 3}
+        m_Texture: {fileID: 2800000, guid: 5c8d4d8d9035ab14aba6ba7b61b54ebd, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _HoverMask:
@@ -320,7 +333,7 @@ Material:
     - _FS_Strength_1: 0.1
     - _FS_Strength_2: 0.05
     - _Freckles_Opacity: 0
-    - _Freckles_Strength: 0.33
+    - _Freckles_Strength: 0
     - _Fresnel_Effect: 0.1
     - _Fresnel_Power: 3
     - _Fresnel_Shadow_Effect: 0
@@ -336,11 +349,11 @@ Material:
     - _Lips_Opacity: 0
     - _MOBILE: 0
     - _Make_Up_Opacity: 1
-    - _Make_Up_Tintable: 1
+    - _Make_Up_Tintable: 0
     - _Metallic: 0
     - _Neck_Shadow_Effect: 0.5
     - _Neck_Shadow_Saturation: 0.25
-    - _Neck_Shrink: 0.01
+    - _Neck_Shrink: 0.005
     - _OcclusionStrength: 1
     - _OpaqueCullMode: 2
     - _Parallax: 0.005
@@ -356,7 +369,7 @@ Material:
     - _Roughness_Noise_Effect: 0.574
     - _Roughness_Noise_Scale: 1200
     - _Shadow_Saturation: 0
-    - _Skin_Smoothness: 0.5
+    - _Skin_Smoothness: 0.6947842
     - _Smoothness: 0.5
     - _SmoothnessTextureChannel: 0
     - _Specular: 0.138
@@ -405,25 +418,12 @@ Material:
     - _DoubleSidedConstants: {r: 1, g: 1, b: -1, a: 0}
     - _EmissionColor: {r: 1, g: 1, b: 1, a: 1}
     - _Eyebrow_Tint: {r: 0.3490566, g: 0.23309642, b: 0.15312387, a: 0}
-    - _Hair_Tint: {r: 0.18039216, g: 0.17254902, b: 0.16470589, a: 1}
+    - _Hair_Tint: {r: 0.18039216, g: 0.17254902, b: 0.16470589, a: 0}
     - _HoverTint: {r: 1, g: 0.6, b: 0, a: 0.5019608}
     - _Lips_Color: {r: 0.6313726, g: 0.27058825, b: 0.22352941, a: 0}
     - _Make_Up_Tint: {r: 0.8, g: 0.4, b: 0.6333332, a: 1}
-    - _Skin_Tint: {r: 0.7, g: 0.56, b: 0.48999998, a: 0}
+    - _Skin_Tint: {r: 0.7, g: 0.070000015, b: 0.070000015, a: 0.29803923}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
     - _Specular: {r: 0.34901962, g: 0.32156864, b: 0.30980393, a: 1}
     - _WorldSpaceLightPos0: {r: 0, g: 0, b: 1, a: 0}
   m_BuildTextureStacks: []
---- !u!114 &156444780895501286
-MonoBehaviour:
-  m_ObjectHideFlags: 11
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 639247ca83abc874e893eb93af2b5e44, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  version: 0

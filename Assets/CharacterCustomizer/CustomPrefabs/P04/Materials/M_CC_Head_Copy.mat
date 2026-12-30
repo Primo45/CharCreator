@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!114 &-227020611712153750
+--- !u!114 &-7833496222407574937
 MonoBehaviour:
   m_ObjectHideFlags: 11
   m_CorrespondingSourceObject: {fileID: 0}
@@ -9,10 +9,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Script: {fileID: 11500000, guid: 639247ca83abc874e893eb93af2b5e44, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  version: 7
+  version: 0
 --- !u!21 &2100000
 Material:
   serializedVersion: 8
@@ -67,7 +67,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Color_Map:
-        m_Texture: {fileID: 2800000, guid: 98efe24f0db22ce44b038e73b2ab51f8, type: 3}
+        m_Texture: {fileID: 2800000, guid: 1b0250b109a90e14a916a441811824b3, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _DetailAlbedoMap:
@@ -320,7 +320,7 @@ Material:
     - _FS_Strength_1: 0.1
     - _FS_Strength_2: 0.05
     - _Freckles_Opacity: 0
-    - _Freckles_Strength: 0.33
+    - _Freckles_Strength: 0.33670297
     - _Fresnel_Effect: 0.1
     - _Fresnel_Power: 3
     - _Fresnel_Shadow_Effect: 0
@@ -340,7 +340,7 @@ Material:
     - _Metallic: 0
     - _Neck_Shadow_Effect: 0.5
     - _Neck_Shadow_Saturation: 0.25
-    - _Neck_Shrink: 0.01
+    - _Neck_Shrink: 0
     - _OcclusionStrength: 1
     - _OpaqueCullMode: 2
     - _Parallax: 0.005
@@ -356,7 +356,7 @@ Material:
     - _Roughness_Noise_Effect: 0.574
     - _Roughness_Noise_Scale: 1200
     - _Shadow_Saturation: 0
-    - _Skin_Smoothness: 0.5
+    - _Skin_Smoothness: 0.69143283
     - _Smoothness: 0.5
     - _SmoothnessTextureChannel: 0
     - _Specular: 0.138
@@ -408,13 +408,13 @@ Material:
     - _Hair_Tint: {r: 0.5686275, g: 0.47058824, b: 0.4, a: 1}
     - _HoverTint: {r: 1, g: 0.6, b: 0, a: 0.5019608}
     - _Lips_Color: {r: 0.7, g: 0.070000015, b: 0.070000015, a: 0.29803923}
-    - _Make_Up_Tint: {r: 0.8, g: 0.4, b: 0.6333332, a: 0.3777256}
+    - _Make_Up_Tint: {r: 0.8, g: 0.4, b: 0.6333332, a: 0.23814163}
     - _Skin_Tint: {r: 0.7, g: 0.56, b: 0.48999998, a: 0}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
     - _Specular: {r: 0.34901962, g: 0.32156864, b: 0.30980393, a: 1}
     - _WorldSpaceLightPos0: {r: 0, g: 0, b: 1, a: 0}
   m_BuildTextureStacks: []
---- !u!114 &1171512754867335499
+--- !u!114 &934242780798672663
 MonoBehaviour:
   m_ObjectHideFlags: 11
   m_CorrespondingSourceObject: {fileID: 0}
@@ -423,7 +423,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 639247ca83abc874e893eb93af2b5e44, type: 3}
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  version: 0
+  version: 7

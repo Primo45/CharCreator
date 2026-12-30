@@ -55,7 +55,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Color_Map:
-        m_Texture: {fileID: 2800000, guid: f5e5e0d4e0847cc4189a23af94decf3d, type: 3}
+        m_Texture: {fileID: 2800000, guid: c55cc2f24c0462a4590821e50fe1bcff, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _DetailAlbedoMap:
@@ -235,7 +235,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _UpperBody_Mask:
-        m_Texture: {fileID: 2800000, guid: c5c5741c17a54504ba3467f9059ba564, type: 3}
+        m_Texture: {fileID: 2800000, guid: f7e4a78138732d74da523c9302f01ad3, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - unity_Lightmaps:
@@ -343,7 +343,7 @@ Material:
     - _Roughness_Noise_Effect: 0.574
     - _Roughness_Noise_Scale: 2500
     - _Shadow_Saturation: 0
-    - _Skin_Smoothness: 0.5
+    - _Skin_Smoothness: 0.69143283
     - _Smoothness: 0.5
     - _SmoothnessTextureChannel: 0
     - _Specular: 0.138
@@ -401,7 +401,7 @@ Material:
     - _Specular: {r: 0.34901962, g: 0.32156864, b: 0.30980393, a: 1}
     - _WorldSpaceLightPos0: {r: 0, g: 0, b: 0, a: 0}
   m_BuildTextureStacks: []
---- !u!114 &4763338569031179374
+--- !u!114 &3648908636428913266
 MonoBehaviour:
   m_ObjectHideFlags: 11
   m_CorrespondingSourceObject: {fileID: 0}
@@ -414,7 +414,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   version: 0
---- !u!114 &7915662810165990782
+--- !u!114 &5052012955406059015
 MonoBehaviour:
   m_ObjectHideFlags: 11
   m_CorrespondingSourceObject: {fileID: 0}

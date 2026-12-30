@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!114 &-2823139327035315618
+--- !u!114 &-6073288105626034362
 MonoBehaviour:
   m_ObjectHideFlags: 11
   m_CorrespondingSourceObject: {fileID: 0}
@@ -9,10 +9,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Script: {fileID: 11500000, guid: 639247ca83abc874e893eb93af2b5e44, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  version: 7
+  version: 0
 --- !u!21 &2100000
 Material:
   serializedVersion: 8
@@ -344,15 +344,15 @@ Material:
     - _SpecularColor: {r: 1, g: 1, b: 1, a: 1}
     - _ThicknessRemap: {r: 0, g: 1, b: 0, a: 0}
     - _Tint: {r: 0.9099731, g: 0.9099731, b: 0.9099731, a: 1}
-    - _Tint_B: {r: 0.8942296, g: 0.5756431, b: 0.3670092, a: 1}
-    - _Tint_G: {r: 0.3490773, g: 0.76432115, b: 0.778306, a: 1}
-    - _Tint_R: {r: 0.20081091, g: 0.24718899, b: 0.34742993, a: 1}
+    - _Tint_B: {r: 0.3096825, g: 0.3096825, b: 0.3096825, a: 1}
+    - _Tint_G: {r: 0.33846593, g: 0.6271875, b: 1, a: 1}
+    - _Tint_R: {r: 0.7719012, g: 0.31015664, b: 0.31015664, a: 1}
     - _TransmittanceColor: {r: 1, g: 1, b: 1, a: 1}
     - _UVDetailsMappingMask: {r: 1, g: 0, b: 0, a: 0}
     - _UVMappingMask: {r: 1, g: 0, b: 0, a: 0}
     - _UVMappingMaskEmissive: {r: 1, g: 0, b: 0, a: 0}
   m_BuildTextureStacks: []
---- !u!114 &7663774647723631292
+--- !u!114 &1341143289331431737
 MonoBehaviour:
   m_ObjectHideFlags: 11
   m_CorrespondingSourceObject: {fileID: 0}
@@ -361,7 +361,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 639247ca83abc874e893eb93af2b5e44, type: 3}
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  version: 0
+  version: 7
